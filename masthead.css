@@ -1,0 +1,12 @@
+.masthead { background: #173b3c; color: #fff; font-family: "Segoe UI",Arial,sans-serif; }
+.mast-inner { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; max-width: 78rem; margin: auto; padding: 1rem 3rem; box-sizing: border-box; }
+.masthead a { color: #fff; text-decoration: none; }
+.masthead a:hover, .masthead a:focus-visible { color: #fff; text-decoration: underline; text-underline-offset: .25em; }
+.identity { display: inline-flex; align-items: center; gap: .7rem; font: 1.12rem Georgia,serif; }
+.identity span { border: 1px solid #adc4bd; padding: .35rem .45rem; font-size: .95rem; }
+.mast-links { display: flex; flex-wrap: wrap; gap: .6rem 1.5rem; font-size: .95rem; }
+@media(max-width: 48rem) {
+  .mast-inner { align-items: flex-start; flex-direction: column; gap: .75rem; padding: .85rem 1.25rem; }
+  .mast-links { gap: .4rem 1rem; }
+}
+

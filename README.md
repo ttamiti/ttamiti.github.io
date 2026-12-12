@@ -13,13 +13,15 @@ Static academic portfolio site for GitHub Pages, built from the CV.
 - `updates.json` - editable career feed data
 - `medium-drafts/cis-bwe-chaos-informed-speech-bandwidth-extension.md` - Medium-ready CIS-BWE draft
 - `medium-drafts/hvac-ear-eavesdropping-human-speech-using-hvac-systems.md` - Medium-ready HVAC-EAR draft
-- `style.css` - website styling
+- `academic.css` - academic homepage styling
+- `masthead.css` - shared navigation
+- `style.css` - article and archive page styling
 - `assets/site.js` - live repository loader and updates feed renderer
 - `assets/cis-bwe-poster.jpg` - article hero image rendered from the ACL 2026 poster
 - `assets/cis-bwe-*.png` - CIS-BWE architecture and subjective-result figures for the article
 - `assets/hvac-ear-*.jpg` - segmented HVAC-EAR poster panels for the article
 - `assets/hvac-ear-spectrogram-reconstruction.png` - HVAC-EAR spectrogram reconstruction figure
-- `assets/profile-photo-edited.jpg` - edited profile photo used on the homepage
+- `assets/tarikul-islam-tamiti.jpg` - formal portrait used on the homepage
 - `assets/profile-photo-edited.png` - full-quality edited profile photo source
 - `assets/prof_pic.png` - previous profile photo
 - `assets/Tarikul_Islam_Tamiti_CV.pdf` - downloadable CV

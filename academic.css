@@ -1,0 +1,68 @@
+@import url("masthead.css");
+
+:root {
+  --ink: #182e38;
+  --quiet: #485e68;
+  --teal: #19615c;
+  --rule: #cbd9d7;
+  --serif: Georgia, Cambria, serif;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--ink);
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; font-size: 1rem; line-height: 1.62; }
+a { color: var(--teal); text-underline-offset: .2em; }
+a:hover { color: #123b38; }
+:focus-visible { outline: 3px solid #bd7117; outline-offset: 3px; }
+.skip { position: absolute; left: 1rem; top: -6rem; background: white; padding: .6rem; z-index: 3; }
+.skip:focus { top: .5rem; }
+.frame { max-width: 78rem; margin: auto; padding: 3.5rem 3rem 1rem; display: grid; grid-template-columns: minmax(13rem, 16rem) minmax(0, 1fr); gap: clamp(2rem, 6vw, 6rem); }
+.profile { align-self: start; }
+.portrait { display: block; width: 100%; height: auto; border-radius: .18rem; }
+.profile h1 { margin: 1.2rem 0 .45rem; font: 600 1.85rem/1.14 var(--serif); letter-spacing: -.035em; }
+.profile p { margin: .35rem 0; }
+.location { color: var(--quiet); font-size: .94rem; }
+.contact-links { display: flex; flex-wrap: wrap; gap: .45rem 1.05rem; border-top: 1px solid var(--rule); margin: 1.15rem 0; padding-top: 1rem; }
+.contact-links a { font-size: .94rem; }
+.email { flex-basis: 100%; }
+.cv-link { display: inline-flex; gap: 1.3rem; align-items: center; padding: .48rem .9rem; text-decoration: none; border: 1px solid var(--teal); border-radius: .18rem; font-weight: 600; }
+.cv-link small { font-weight: 400; font-size: .8rem; }
+main { min-width: 0; }
+main section { margin: 0 0 2.75rem; scroll-margin-top: 1.5rem; }
+.intro { max-width: 50rem; }
+.intro .affiliation { font: 600 .83rem/1.4 "Segoe UI",sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--teal); margin: 0 0 .85rem; }
+.intro h2 { margin: 0 0 1.35rem; font: 500 clamp(2.6rem, 4.4vw, 4.1rem)/1.04 var(--serif); letter-spacing: -.055em; }
+.intro p { color: var(--quiet); margin: .78rem 0; font-size: 1.06rem; }
+.heading { border-top: 2px solid var(--ink); padding: .8rem 0 .5rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+.heading h2 { font: 500 1.95rem/1.2 var(--serif); margin: 0; letter-spacing: -.035em; }
+.heading a, .section-note { font-size: .94rem; }
+.news { display: grid; grid-template-columns: 5.5rem 1fr; gap: .65rem 1rem; margin: .7rem 0 0; }
+.news dt, .entries time, .venue { color: var(--teal); font-size: .875rem; font-weight: 600; }
+.news dd { margin: 0; }
+.section-note { color: var(--quiet); margin: 0 0 .4rem; }
+.papers article, .entries article { border-bottom: 1px solid var(--rule); padding: 1.05rem 0; }
+.papers h3, .entries h3, .two-col h3 { margin: .2rem 0; font: 600 1.2rem/1.35 var(--serif); }
+.papers p, .entries p { color: var(--quiet); margin: .25rem 0; }
+.papers a { font-size: .94rem; }
+.entries article { display: grid; grid-template-columns: 8.2rem 1fr; gap: 1rem; }
+.entries time { padding-top: .25rem; }
+details { margin-top: 1rem; }
+summary { cursor: pointer; font-weight: 600; color: var(--teal); }
+.preprints, .two-col ul { padding-left: 1.25rem; }
+.preprints li { margin-bottom: .75rem; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: .8rem; }
+.two-col p, .two-col ul { margin-top: .5rem; }
+footer { display: flex; justify-content: space-between; border-top: 1px solid var(--rule); color: var(--quiet); padding: 1rem 0; }
+@media(max-width: 48rem) {
+  .frame { display: block; padding: 1.7rem 1.25rem; }
+  .profile { display: grid; grid-template-columns: 7rem 1fr; gap: 0 1.2rem; margin-bottom: 2.2rem; }
+  .profile h1 { margin: 0 0 .4rem; font-size: 1.55rem; }
+  .contact-links { grid-column: 1/-1; margin: .85rem 0; padding-top: .7rem; }
+  .email { flex-basis: auto; }
+  .cv-link { grid-column: 1/-1; justify-self: start; }
+  .intro h2 { font-size: clamp(2.3rem,8vw,3.3rem); }
+  .entries article,.two-col { display: block; }
+  .news { grid-template-columns: 4.5rem 1fr; gap: .7rem; }
+  .heading { flex-wrap: wrap; gap: .3rem .8rem; }
+}
+
