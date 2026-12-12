@@ -1,10 +1,60 @@
 [
   {
+    "date": "2026-12",
+    "type": "Education",
+    "title": "Passed my Ph.D. comprehensive examination",
+    "summary": "George Mason University, Department of Cyber Security Engineering."
+  },
+  {
+    "date": "2026-11",
+    "type": "Peer review",
+    "title": "Served as a reviewer for ICASSP 2027",
+    "summary": "In November 2026, I reviewed submissions for the 2027 IEEE International Conference on Acoustics, Speech and Signal Processing."
+  },
+  {
+    "date": "2026-11",
+    "type": "Paper acceptance",
+    "title": "HFSWO accepted to AAAI 2027",
+    "summary": "High Frequency Safeguard and Weighted Objective Scoring Bandwidth Extension",
+    "source": "https://aaai.org/conference/aaai/aaai-27/review-process/",
+    "url": "https://arxiv.org/abs/2611.02235",
+    "linkLabel": "arXiv"
+  },
+  {
+    "date": "2026-08",
+    "type": "Paper acceptance",
+    "title": "UDSS-BWE accepted to the EMNLP 2026 main conference",
+    "summary": "UDSS-BWE: Uncertainty- and Decision-Science Inspired Swin BandWidth Extension",
+    "source": "https://2026.emnlp.org/"
+  },
+  {
+    "date": "2026-06-28",
+    "type": "Education",
+    "title": "Expected M.S. milestone in Fall 2026",
+    "summary": "Expected to receive the master's milestone in the INFT PhD program at George Mason University in Fall 2026."
+  },
+  {
+    "date": "2026-06",
+    "type": "Paper acceptance",
+    "title": "CAPS accepted to Interspeech 2026",
+    "summary": "CAPS: A Cascaded Reconstruction Model to Power Saving in Hearables Using Sub-Nyquist Sampling with Bandwidth Extension",
+    "source": "https://isca-speech.org/ISCA-Presidents-Message"
+  },
+  {
     "date": "2026-05-19",
     "type": "GMU Feature",
     "title": "Work featured in GMU Cyber Security Engineering story",
     "summary": "GMU's Department of Cyber Security Engineering featured the chaos-informed speech reconstruction work behind CIS-BWE in \"Chaos theory finds its voice.\"",
     "url": "https://cybersecurity.gmu.edu/news/2026-05/chaos-theory-finds-its-voice"
+  },
+  {
+    "date": "2026-04",
+    "type": "Paper acceptance",
+    "title": "CIS-BWE accepted to the ACL 2026 main conference",
+    "summary": "CIS-BWE: Chaos-Informed Speech Bandwidth Extension",
+    "source": "https://2026.aclweb.org/",
+    "url": "cis-bwe-chaos-informed-speech-bandwidth-extension.html",
+    "linkLabel": "Research article"
   },
   {
     "date": "2026-03-17",
@@ -14,16 +64,38 @@
     "url": "https://volgenau.gmu.edu/news/2026-03/staying-ahead-current"
   },
   {
-    "date": "2026-06-28",
-    "type": "Publication",
-    "title": "CIS-BWE accepted to ACL 2026",
-    "summary": "CIS-BWE: Chaos-Informed Speech Bandwidth Extension was accepted to ACL 2026.",
-    "url": "https://arxiv.org/abs/2507.15970"
+    "date": "2026-03",
+    "type": "Paper acceptance",
+    "title": "WaLi accepted to IEEE HOST 2026",
+    "summary": "WaLi: Can Pressure Sensors in HVAC Systems Capture Human Speech? HOST listed the paper as accepted. The fall and winter cycles had final notifications in November 2025 and March 2026.",
+    "source": "https://host.conferences.computer.org/2026/",
+    "dateLabel": "By Mar 2026",
+    "url": "https://host.conferences.computer.org/2026/accepted-papers/",
+    "linkLabel": "Accepted papers"
   },
   {
-    "date": "2026-06-28",
-    "type": "Education",
-    "title": "Expected M.S. milestone in Fall 2026",
-    "summary": "Expected to receive the master's milestone in the INFT PhD program at George Mason University in Fall 2026."
+    "date": "2026-01",
+    "type": "Paper acceptance",
+    "title": "NLDSI-BWE accepted to ICASSP 2026",
+    "summary": "NLDSI-BWE: Non Linear Dynamical Systems-Inspired Multi Resolution Discriminators for Speech Bandwidth Extension",
+    "source": "https://2026.ieeeicassp.org/event/paper-acceptance/"
+  },
+  {
+    "date": "2026-01",
+    "type": "Paper acceptance",
+    "title": "HVAC-EAR accepted to ICASSP 2026",
+    "summary": "HVAC-EAR: Eavesdropping Human Speech Using HVAC Systems",
+    "source": "https://2026.ieeeicassp.org/event/paper-acceptance/",
+    "url": "hvac-ear-eavesdropping-human-speech-using-hvac-systems.html",
+    "linkLabel": "Research article"
+  },
+  {
+    "date": "2024-11",
+    "type": "Paper acceptance",
+    "title": "Bangla medical specialty prediction paper accepted to IEEE ICCIT 2024",
+    "summary": "Enhancing Diagnostic Accuracy in Bangla: LLM Approaches to Gender Based Medical Specialty Prediction",
+    "source": "https://iccit.org.bd/2024/important-dates/",
+    "url": "https://ieeexplore.ieee.org/abstract/document/11022612",
+    "linkLabel": "IEEE Xplore"
   }
 ]

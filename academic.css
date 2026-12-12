@@ -48,8 +48,9 @@ main section { margin: 0 0 2.75rem; scroll-margin-top: 1.5rem; }
 .entries time { padding-top: .25rem; }
 details { margin-top: 1rem; }
 summary { cursor: pointer; font-weight: 600; color: var(--teal); }
-.preprints, .two-col ul { padding-left: 1.25rem; }
-.preprints li { margin-bottom: .75rem; }
+.two-col ul { padding-left: 1.25rem; }
+.papers { margin: 0; padding-left: 2rem; }
+.papers > li::marker { color: var(--teal); font-weight: 600; font-variant-numeric: tabular-nums; }
 .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: .8rem; }
 .two-col p, .two-col ul { margin-top: .5rem; }
 footer { display: flex; justify-content: space-between; border-top: 1px solid var(--rule); color: var(--quiet); padding: 1rem 0; }

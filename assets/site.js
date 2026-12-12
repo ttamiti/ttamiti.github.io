@@ -2,6 +2,11 @@
   const githubUser = "ttamiti";
 
   function formatDate(value) {
+    if (/^\d{4}-\d{2}$/.test(value)) {
+      return new Date(value + "-01T00:00:00").toLocaleDateString("en-US", {
+        month: "short", year: "numeric"
+      });
+    }
     const date = new Date(value + "T00:00:00");
     if (Number.isNaN(date.getTime())) return value;
     return date.toLocaleDateString("en-US", {
@@ -36,19 +41,34 @@
         return;
       }
 
+      const dateLabel = (item) => escapeHtml(item.dateLabel || formatDate(item.date));
+      if (targetId === "home-updates") {
+        const timeline = (entries) => '<dl class="news">' + entries.map(item =>
+          `<dt>${dateLabel(item)}</dt><dd>${escapeHtml(item.title)}</dd>`
+        ).join("") + '</dl>';
+        const earlier = visibleItems.slice(6);
+        target.innerHTML = timeline(visibleItems.slice(0, 6)) + (earlier.length
+          ? `<details><summary>Earlier news (${earlier.length})</summary>${timeline(earlier)}</details>`
+          : "");
+        return;
+      }
       target.innerHTML = visibleItems.map((item) => {
-        const link = item.url ? `<a href="${escapeHtml(item.url)}">Read more</a>` : "";
+        const links = [];
+        if (item.url) links.push(`<a href="${escapeHtml(item.url)}">${escapeHtml(item.linkLabel || "Read more")}</a>`);
+        if (item.source) links.push(`<a href="${escapeHtml(item.source)}">Notification schedule</a>`);
         return `
           <article class="update-card">
-            <span>${escapeHtml(item.type)} · ${formatDate(item.date)}</span>
+            <span>${escapeHtml(item.type)} · ${dateLabel(item)}</span>
             <h3>${escapeHtml(item.title)}</h3>
             <p>${escapeHtml(item.summary)}</p>
-            ${link}
+            ${links.join(" · ")}
           </article>
         `;
       }).join("");
     } catch (error) {
-      target.innerHTML = '<article class="status-card"><p>Updates are temporarily unavailable.</p></article>';
+      if (targetId !== "home-updates") {
+        target.innerHTML = '<article class="status-card"><p>Updates are temporarily unavailable.</p></article>';
+      }
     }
   }
 

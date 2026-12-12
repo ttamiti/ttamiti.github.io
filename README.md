@@ -50,13 +50,13 @@ The website uses the contact links embedded in the CV:
 
 Add new career updates to `updates.json`. Each item supports:
 
-- `date` - posting date in `YYYY-MM-DD` format
+- `date` - event date in `YYYY-MM-DD` or `YYYY-MM` format
 - `type` - short category, such as `Publication`, `Education`, or `Teaching`
 - `title` - update headline
 - `summary` - one-sentence description
 - `url` - optional link
 
-The homepage shows the three newest items. `updates.html` shows the full feed.
+Use `dateLabel` for a qualified date, `source` for the notification schedule, and `linkLabel` for descriptive link text. The homepage shows six recent entries and an expandable list of earlier news. `updates.html` shows the full feed.
 
 ## Repository Page
 
